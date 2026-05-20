@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #f4f4f4;
+    padding: 40px;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+a{
+    text-decoration: none;
+}
+
+.add-btn{
+    display: inline-block;
+    margin-bottom: 25px;
+    padding: 10px 20px;
+    background-color: #1877f2;
+    color: white;
+    border-radius: 8px;
+}
+
+.expense-card{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.expense-card h3{
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.actions{
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.edit-btn{
+    padding: 8px 15px;
+    background-color: orange;
+    color: white;
+    border-radius: 6px;
+}
+
+.delete-btn{
+    padding: 8px 15px;
+    border: none;
+    background-color: crimson;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expenses Tracker</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Expenses Tracker</h1>
+    <a class="add-btn" href="/expenses/new">Add Expense</a>
+    <% for(let exp of expenses){ %>
+        <div class="expense-card">
+            <h3>Title : <%= exp.title %></h3>
+            <h3>Amount : ₹ <%= exp.amount %></h3>
+            <h3>Type : <%= exp.type %></h3>
+
+            <div class="actions">
+                <a class="edit-btn" href="/expenses/<%= exp.id %>/edit">Edit</a>
+                <form method="POST" action="/expenses/<%= exp.id %>?_method=DELETE">
+                    <button class="delete-btn">Delete</button>
+                </form>
+            </div>
+        </div>
+    <% } %>
+</body>
+</html>

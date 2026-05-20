@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Expense</title>
+    <link rel="stylesheet" href="/editStyle.css">
+</head>
+
+<body>
+    <form method="POST" action="/expenses/<%= expense.id %>?_method=PATCH">
+        <h1>Edit Expense</h1>
+        <p><strong>ID:</strong> <%= expense.id %></p>
+        <input type="text" name="title" value="<%= expense.title %>"placeholder="Enter title">
+
+        <input type="number" name="amount" value="<%= expense.amount %>"placeholder="Enter amount">
+
+        <select name="type">
+            <option value="income"<%= expense.type === "income" ? "selected" : "" %>>Income</option>
+            <option value="expenses"<%= expense.type === "expenses" ? "selected" : "" %>>Expenses</option>
+        </select>
+
+        <button>Update Expense</button>
+    </form>
+
+</body>
+</html>

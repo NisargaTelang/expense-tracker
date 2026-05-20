@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add new expensest</title>
+    <link rel="stylesheet" href="/newStyle.css">
+</head>
+<body>
+    <form method="POST" action = "/expenses">
+        <input type="text" name="title" placeholder="expenses title">
+        <input type="number" name="amount" placeholder="amount">
+        <select name="type" id="">
+            <option value="income">Income</option>
+            <option value="expenses">Expenses</option>
+        </select>
+
+        <button>Add</button>
+    </form>
+</body>
+</html>
